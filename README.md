@@ -27,7 +27,7 @@
  * [Bearychat](https://bearychat.com) - 免费的在线团队沟通工具，免费版提供最多 500 位团队成员的实时沟通。
  * [Teambition](https://www.teambition.com) - 免费版有 20 个项目额度，每个项目不限制人数。
  * [瀑布IM](https://pubu.im) - 免费的团队线上即时沟通服务，可以整合各种 SaaS 服务和接收通知，让团队和远程沟通更有效。
- * [石墨](https://shimo.im) - 免费的在线实时协作文档服务，界面简单清晰，多人协同编辑，可以讨论和查看变更。
+ * [Knocket](https://trtc.io/solutions/knocket) - 永久免费的网站在线聊天组件，一行代码集成 live chat + 可分享联系页 + 统一 Telegram/Email 收件箱，无广告无座位限制。 * [石墨](https://shimo.im) - 免费的在线实时协作文档服务，界面简单清晰，多人协同编辑，可以讨论和查看变更。
  * [Tower](http://tower.im) - 以简单、好用著称的团队在线协作系统，提供任务指派、在线讨论、文档协作、日程安排、周报管理等功能。基础功能免费，高级功能（API 接口、数据统计、视频会议等）收费。
  * [码云](http://git.oschina.net/) - 免费提供团队协作、源码托管、代码质量分析、代码评审、测试、代码演示等功能。
 
